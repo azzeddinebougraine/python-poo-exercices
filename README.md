@@ -1,4 +1,4 @@
-# Exercices Python
+## Contenu
 
 | Fichier | Sujet |
 |---|---|
@@ -7,5 +7,4 @@
 | `poo/batiment.py` | Héritage, getters/setters, `__str__` |
 | `poo/compte_bancaire.py` | Classe et méthodes |
 | `poo/contact.py` | Encapsulation et authentification |
-
-Lancer un exercice : `python poo/voiture.py`
+| `poo/reservation_hotel.py` | Héritage, calcul du coût des réservations |
